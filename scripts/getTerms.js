@@ -1,4 +1,3 @@
- 
 const $ = require('jquery');
 const deleteTerm = require('./deleteTerm');
 

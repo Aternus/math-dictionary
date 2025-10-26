@@ -1,4 +1,3 @@
- 
 const $ = require('jquery');
 const getTerms = require('./getTerms');
 

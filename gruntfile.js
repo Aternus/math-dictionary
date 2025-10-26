@@ -69,7 +69,7 @@ module.exports = function (grunt) {
     watch: {
       js: {
         // since the pattern includes gruntfile.js,
-        // if gruntfile.js is changed grunt will be reloaded
+        // if gruntfile.js is changed, grunt will be reloaded
         files: ['*.js', 'scripts/*.js'],
         tasks: ['js'],
       },
